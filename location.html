@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact | My Portfolio</title>
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+</head>
+<body>
+
+<header class="header">
+<a class="brand" href="index.html">JOHN HANSEL<span> Y. DOÑA</span></a>
+<button class="menu-toggle" onclick="toggleMenu()">☰</button>
+<nav id="mainNav">
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="education.html">Education</a>
+<a href="portfolio.html">Portfolio</a>
+<a class="current" href="location.html">Contact</a>
+</nav>
+</header>
+
+<main class="wrap inner-page">
+<p class="kicker">05 / MY CONTACT</p>
+<h1 class="page-title">Let's <em>connect.</em></h1>
+
+<p class="page-lead">
+You can reach me through the details below.
+</p>
+
+<div class="contact-layout">
+
+<section class="contact-details">
+<div>
+<span class="contact-label">EMAIL</span>
+<p>Amoresjohnhansel@gmail.com</p>
+</div>
+
+<div>
+<span class="contact-label">CONTACT NUMBER</span>
+<p>09261625536</p>
+</div>
+
+<div>
+<span class="contact-label">LOCATION</span>
+<p>Maluko, Manolo Fortich Bukidnon Philippines</p>
+</div>
+
+<div>
+<span class="contact-label">GITHUB</span>
+<p>https://github.com/johnhanselamores-max/Event-Driven-Portfolio.git</p>
+</div>
+</section>
+
+<section class="map-section">
+<div class="map-heading">
+<div>
+<span class="kicker">MAP / 10 MARKERS</span>
+<h2>Places in Maluko.</h2>
+
+
+<div id="map"></div>
+</section>
+
+</div>
+</main>
+
+<footer>© <span class="year"></span> JOHN HANSEL Y. DOÑA</footer>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="script.js"></script>
+<script src="location.js"></script>
+
+</body>
+</html>
